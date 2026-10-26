@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#9](https://github.com/SubaashNair/subashanan-nair-portfolio/pull/9) in [SubaashNair/subashanan-nair-portfolio](https://github.com/SubaashNair/subashanan-nair-portfolio)
+1. 💪 Opened PR [#2345](https://github.com/nikitabobko/AeroSpace/pull/2345) in [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace)
 <!--END_SECTION:activity-->
