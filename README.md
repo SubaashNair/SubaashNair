@@ -9,7 +9,7 @@
 - Currently learning **how to train LLMs from scratch with open source stacks**: tokenizer training, pretraining, supervised fine-tuning, and RL
 - Exploring **fine-tuning open source models** (LoRA, QLoRA, TRL) and **LLM evaluation, inference, and serving**, with experiment tracking on **MLflow**
 - Interested in **AI agents**, tool use, and retrieval augmented generation
-- Currently learning **efficient training of small open source language models on consumer hardware** using **Unsloth, Axolotl, and MLX**, with **GGUF quantization, llama.cpp, Ollama, and LM Studio** for local inference
+- Currently exploring **efficient training of small open source language models on consumer hardware** using **Unsloth, Axolotl, and MLX**, with **GGUF quantization, llama.cpp, Ollama, and LM Studio** for local inference
 - Ask me about **Machine Learning, NLP, LLMs, and Data Science**
 - Check out my **[Kaggle Profile](https://www.kaggle.com/noir1112)** for competitions and notebooks
 
