@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#54702](https://github.com/pandas-dev/pandas/issues/54702#issuecomment-7381251212) in [pandas-dev/pandas](https://github.com/pandas-dev/pandas)
+1. ❗ Opened issue [#12287](https://github.com/marimo-team/marimo/issues/12287) in [marimo-team/marimo](https://github.com/marimo-team/marimo)
 <!--END_SECTION:activity-->
