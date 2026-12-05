@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#12287](https://github.com/marimo-team/marimo/issues/12287) in [marimo-team/marimo](https://github.com/marimo-team/marimo)
+1. ℹ️ Reopened PR [#4](https://github.com/SubaashNair/marimo-ipynb/pull/4) in [SubaashNair/marimo-ipynb](https://github.com/SubaashNair/marimo-ipynb)
 <!--END_SECTION:activity-->
