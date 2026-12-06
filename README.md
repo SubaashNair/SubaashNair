@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Reopened PR [#4](https://github.com/SubaashNair/marimo-ipynb/pull/4) in [SubaashNair/marimo-ipynb](https://github.com/SubaashNair/marimo-ipynb)
+1. 🗣 Commented on [#39459](https://github.com/openedx/openedx-platform/pull/39459#issuecomment-7438892439) in [openedx/openedx-platform](https://github.com/openedx/openedx-platform)
 <!--END_SECTION:activity-->
