@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#39459](https://github.com/openedx/openedx-platform/pull/39459#issuecomment-7438892439) in [openedx/openedx-platform](https://github.com/openedx/openedx-platform)
+1. ❗ Opened issue [#4950](https://github.com/omacom/omarchy-pkgs/issues/4950) in [omacom/omarchy-pkgs](https://github.com/omacom/omarchy-pkgs)
 <!--END_SECTION:activity-->
