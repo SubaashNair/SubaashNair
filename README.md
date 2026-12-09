@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#4950](https://github.com/omacom/omarchy-pkgs/issues/4950) in [omacom/omarchy-pkgs](https://github.com/omacom/omarchy-pkgs)
+1. 🎉 Merged PR [#10](https://github.com/SubaashNair/agent-trio-event-planner/pull/10) in [SubaashNair/agent-trio-event-planner](https://github.com/SubaashNair/agent-trio-event-planner)
 <!--END_SECTION:activity-->
