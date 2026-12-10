@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#10](https://github.com/SubaashNair/agent-trio-event-planner/pull/10) in [SubaashNair/agent-trio-event-planner](https://github.com/SubaashNair/agent-trio-event-planner)
+1. 🚀 Published release [Rig 0.2.0](https://github.com/SubaashNair/rig/releases/tag/v0.2.0) in [SubaashNair/rig](https://github.com/SubaashNair/rig)
 <!--END_SECTION:activity-->
