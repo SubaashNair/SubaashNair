@@ -7,7 +7,7 @@
 
 - Currently working on **PyPI Packages for Data Science**, including **[optimrl](https://pypi.org/project/optimrl/)** for GRPO based RL training of language models
 - Currently learning **how to train LLMs from scratch with open source stacks**: tokenizer training, pretraining, supervised fine-tuning, and RL
-- Exploring **fine-tuning open source models** (LoRA, QLoRA, TRL) and **LLM evaluation, inference, and serving**, with experiment tracking on **MLflow**
+- Published my first fine-tuned model, **[Qwen3-4B-Tutor](https://huggingface.co/noir1112/Qwen3-4B-Tutor-lora)**, a LoRA tutor for STEM questions with [GGUF builds](https://huggingface.co/noir1112/Qwen3-4B-Tutor-GGUF) for local use
 - Interested in **AI agents**, tool use, and retrieval augmented generation
 - Currently exploring **efficient training of small open source language models on consumer hardware** using **Unsloth, Axolotl, and MLX**, with **GGUF quantization, llama.cpp, Ollama, and LM Studio** for local inference
 - Ask me about **Machine Learning, NLP, LLMs, and Data Science**
