@@ -7,7 +7,7 @@
 
 - Currently working on **PyPI Packages for Data Science**, including **[optimrl](https://pypi.org/project/optimrl/)** for GRPO based RL training of language models
 - Currently learning **how to train LLMs from scratch with open source stacks**: tokenizer training, pretraining, supervised fine-tuning, and RL
-- Exploring **fine-tuning open source models** (LoRA, QLoRA, TRL) and **LLM evaluation, inference, and serving**, with experiment tracking on **MLflow**
+- Published my first fine-tuned model, **[Qwen3-4B-Tutor](https://huggingface.co/noir1112/Qwen3-4B-Tutor-lora)**, a LoRA tutor for STEM questions with [GGUF builds](https://huggingface.co/noir1112/Qwen3-4B-Tutor-GGUF) for local use
 - Interested in **AI agents**, tool use, and retrieval augmented generation
 - Currently exploring **efficient training of small open source language models on consumer hardware** using **Unsloth, Axolotl, and MLX**, with **GGUF quantization, llama.cpp, Ollama, and LM Studio** for local inference
 - Ask me about **Machine Learning, NLP, LLMs, and Data Science**
@@ -40,7 +40,7 @@
 
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subashanan-nair-52b282129/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subashanan-nair/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/noir1112)
 [![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/user/noir1112/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/noir1112)
