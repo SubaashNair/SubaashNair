@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#26](https://github.com/SubaashNair/subashanan-nair-portfolio/pull/26) in [SubaashNair/subashanan-nair-portfolio](https://github.com/SubaashNair/subashanan-nair-portfolio)
+1. 🚀 Published release [Rig 0.3.0](https://github.com/SubaashNair/rig/releases/tag/v0.3.0) in [SubaashNair/rig](https://github.com/SubaashNair/rig)
 <!--END_SECTION:activity-->
