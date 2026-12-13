@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Rig 0.3.0](https://github.com/SubaashNair/rig/releases/tag/v0.3.0) in [SubaashNair/rig](https://github.com/SubaashNair/rig)
+1. 🗣 Commented on [#860](https://github.com/spacepy/spacepy/pull/860#issuecomment-7669160983) in [spacepy/spacepy](https://github.com/spacepy/spacepy)
 <!--END_SECTION:activity-->
