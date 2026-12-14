@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#860](https://github.com/spacepy/spacepy/pull/860#issuecomment-7669160983) in [spacepy/spacepy](https://github.com/spacepy/spacepy)
+1. 💪 Opened PR [#789](https://github.com/openedx/xblock-lti-consumer/pull/789) in [openedx/xblock-lti-consumer](https://github.com/openedx/xblock-lti-consumer)
 <!--END_SECTION:activity-->
