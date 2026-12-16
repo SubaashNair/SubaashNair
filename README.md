@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#789](https://github.com/openedx/xblock-lti-consumer/pull/789) in [openedx/xblock-lti-consumer](https://github.com/openedx/xblock-lti-consumer)
+1. ❗ Opened issue [#23429](https://github.com/omacom/omarchy/issues/23429) in [omacom/omarchy](https://github.com/omacom/omarchy)
 <!--END_SECTION:activity-->
