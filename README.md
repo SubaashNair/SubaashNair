@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#23429](https://github.com/omacom/omarchy/issues/23429) in [omacom/omarchy](https://github.com/omacom/omarchy)
+1. 🗣 Commented on [#9030](https://github.com/huggingface/trl/issues/9030#issuecomment-7793158278) in [huggingface/trl](https://github.com/huggingface/trl)
 <!--END_SECTION:activity-->
