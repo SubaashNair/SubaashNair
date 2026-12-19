@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#9030](https://github.com/huggingface/trl/issues/9030#issuecomment-7793158278) in [huggingface/trl](https://github.com/huggingface/trl)
+1. 🎉 Merged PR [#26](https://github.com/Penang-Institute/tableau-pipeline/pull/26) in [Penang-Institute/tableau-pipeline](https://github.com/Penang-Institute/tableau-pipeline)
 <!--END_SECTION:activity-->
