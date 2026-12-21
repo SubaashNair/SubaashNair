@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#26](https://github.com/Penang-Institute/tableau-pipeline/pull/26) in [Penang-Institute/tableau-pipeline](https://github.com/Penang-Institute/tableau-pipeline)
+1. 🗣 Commented on [#23429](https://github.com/omacom/omarchy/issues/23429#issuecomment-7884626234) in [omacom/omarchy](https://github.com/omacom/omarchy)
 <!--END_SECTION:activity-->
