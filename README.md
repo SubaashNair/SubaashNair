@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#23429](https://github.com/omacom/omarchy/issues/23429#issuecomment-7884626234) in [omacom/omarchy](https://github.com/omacom/omarchy)
+1. 🗣 Commented on [#72698](https://github.com/pandas-dev/pandas/pull/72698#issuecomment-8037953877) in [pandas-dev/pandas](https://github.com/pandas-dev/pandas)
 <!--END_SECTION:activity-->
