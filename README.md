@@ -161,5 +161,5 @@
 ## Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#23429](https://github.com/omacom/omarchy/issues/23429#issuecomment-8125804095) in [omacom/omarchy](https://github.com/omacom/omarchy)
+1. 🗣 Commented on [#1730](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1730#issuecomment-8257824152) in [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules)
 <!--END_SECTION:activity-->
